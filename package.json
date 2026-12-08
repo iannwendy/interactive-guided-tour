@@ -1,0 +1,26 @@
+{
+  "name": "interactive-guided-tour",
+  "description": "Declarative React + TypeScript + CSS Modules interactive product guided-tour engine featuring viewport zoom/pan, 200cqw spotlight cutouts, pulsing hotspots, simulated typing, 5-way auto-clamped callouts, keyboard/fullscreen navigation, and accessible transcripts.",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "tour:verify": "node scripts/tour-cli.mjs --verify",
+    "verify": "node tests/verify-tour.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "playwright": "^1.49.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.3"
+  }
+}
