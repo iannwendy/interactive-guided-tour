@@ -1,0 +1,947 @@
+.scene {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1280 / 800;
+  container-type: inline-size;
+  background: #f6f6f9;
+  color: #32324d;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-select: none;
+  line-height: 1.25;
+}
+
+/* Leftmost Strapi Admin Icon Rail */
+.rail {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 3.91%;
+  height: 100%;
+  background: #ffffff;
+  border-right: 1px solid #eaeaef;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.4cqw 0;
+  box-sizing: border-box;
+}
+
+.brandMark {
+  width: 2.35cqw;
+  height: 2.35cqw;
+  border-radius: 0.45cqw;
+  background: #4945ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2.1cqw;
+}
+
+.brandMark svg {
+  width: 1.4cqw;
+  height: 1.4cqw;
+  fill: #ffffff;
+}
+
+.railIcons {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.9cqw;
+  width: 100%;
+}
+
+.railItem {
+  width: 2.5cqw;
+  height: 2.5cqw;
+  border-radius: 0.4cqw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666687;
+}
+
+.railItemActive {
+  background: #f0f0ff;
+  color: #4945ff;
+}
+
+.railItem svg {
+  width: 1.35cqw;
+  height: 1.35cqw;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.railAvatar {
+  margin-top: auto;
+  width: 2.4cqw;
+  height: 2.4cqw;
+  border-radius: 9999px;
+  background: #4945ff;
+  color: #ffffff;
+  font-size: 0.9cqw;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Content-Type Builder Sub-Navigation */
+.subnav {
+  position: absolute;
+  left: 3.91%;
+  top: 0;
+  width: 19.06%;
+  height: 100%;
+  background: #ffffff;
+  border-right: 1px solid #eaeaef;
+  box-sizing: border-box;
+}
+
+.subnavTitle {
+  position: absolute;
+  left: 10.65%;
+  top: 3.1%;
+  font-size: 1.32cqw;
+  font-weight: 700;
+  color: #32324d;
+  letter-spacing: -0.01em;
+}
+
+.saveBtn {
+  position: absolute;
+  left: 5.94%;
+  top: 9.63%;
+  width: 11.8%;
+  height: 4%;
+  border-radius: 0.35cqw;
+  background: #eaeaef;
+  border: 1px solid #dcdce4;
+  color: #666687;
+  font-size: 0.95cqw;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.saveBtnActive {
+  background: #4945ff;
+  border-color: #4945ff;
+  color: #ffffff;
+}
+
+.moreBtn {
+  position: absolute;
+  left: 18.36%;
+  top: 9.63%;
+  width: 2.5%;
+  height: 4%;
+  border-radius: 0.35cqw;
+  background: #ffffff;
+  border: 1px solid #dcdce4;
+  color: #666687;
+  font-size: 1.05cqw;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.searchInput {
+  position: absolute;
+  left: 5.94%;
+  top: 15.1%;
+  width: 14.92%;
+  height: 3.9%;
+  border-radius: 0.35cqw;
+  background: #ffffff;
+  border: 1px solid #dcdce4;
+  color: #8e8ea9;
+  font-size: 0.95cqw;
+  display: flex;
+  align-items: center;
+  gap: 0.45cqw;
+  padding: 0 0.7cqw;
+  box-sizing: border-box;
+}
+
+.searchInput svg {
+  width: 1cqw;
+  height: 1cqw;
+  fill: none;
+  stroke: #666687;
+  stroke-width: 1.8;
+}
+
+.navSection {
+  position: absolute;
+  left: 5.94%;
+  width: 14.92%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.78cqw;
+  font-weight: 700;
+  color: #666687;
+  letter-spacing: 0.04em;
+}
+
+.navSectionLeft {
+  display: flex;
+  align-items: center;
+  gap: 0.5cqw;
+}
+
+.navCount {
+  background: #eaeaef;
+  color: #4a4a6a;
+  border-radius: 0.25cqw;
+  padding: 0.1cqw 0.42cqw;
+  font-size: 0.75cqw;
+  font-weight: 600;
+}
+
+.navPlus {
+  color: #666687;
+  font-size: 1.15cqw;
+  font-weight: 500;
+}
+
+.navItem {
+  position: absolute;
+  left: 4.53%;
+  width: 17.73%;
+  height: 4.2%;
+  border-radius: 0.35cqw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1.4cqw;
+  box-sizing: border-box;
+  font-size: 1cqw;
+  color: #4a4a6a;
+}
+
+.navItemTall {
+  height: 6%;
+}
+
+.navItemActive {
+  background: #f0f0ff;
+  color: #4945ff;
+  font-weight: 600;
+}
+
+.navItemLabel {
+  display: flex;
+  align-items: center;
+  gap: 0.6cqw;
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.navDot {
+  width: 0.35cqw;
+  height: 0.35cqw;
+  border-radius: 9999px;
+  background: currentColor;
+  opacity: 0.7;
+  flex-shrink: 0;
+}
+
+.navStatusBadge {
+  font-size: 0.78cqw;
+  font-weight: 700;
+  padding: 0.15cqw 0.42cqw;
+  border-radius: 0.25cqw;
+}
+
+.statusNew {
+  background: #eafbe7;
+  color: #2f6846;
+}
+
+.statusModified {
+  background: #fdf4dc;
+  color: #b16900;
+}
+
+.navSubGroup {
+  position: absolute;
+  left: 5.94%;
+  width: 14.92%;
+  font-size: 0.95cqw;
+  color: #666687;
+}
+
+.navSubGroupHeader {
+  display: flex;
+  align-items: center;
+  gap: 0.4cqw;
+  font-weight: 600;
+  color: #4a4a6a;
+  margin-bottom: 0.6cqw;
+}
+
+.navSubChild {
+  padding: 0.35cqw 0 0.35cqw 1.35cqw;
+  color: #666687;
+  font-size: 0.92cqw;
+}
+
+/* Main Content Area */
+.mainHeaderTitle {
+  position: absolute;
+  left: 26.48%;
+  top: 4.8%;
+  font-size: 2.2cqw;
+  font-weight: 700;
+  color: #32324d;
+  letter-spacing: -0.02em;
+}
+
+.headerIconBtn {
+  position: absolute;
+  left: 58.9%;
+  top: 5.2%;
+  width: 2.3%;
+  height: 4.5%;
+  border-radius: 0.35cqw;
+  background: #ffffff;
+  border: 1px solid #dcdce4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666687;
+  font-size: 1cqw;
+}
+
+.configureBtn {
+  position: absolute;
+  left: 62.1%;
+  top: 5.2%;
+  width: 13.5%;
+  height: 4.5%;
+  border-radius: 0.35cqw;
+  background: #ffffff;
+  border: 1px solid #dcdce4;
+  color: #32324d;
+  font-size: 0.92cqw;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45cqw;
+  box-sizing: border-box;
+}
+
+.editHeaderBtn {
+  position: absolute;
+  left: 76.1%;
+  top: 5.2%;
+  width: 6.4%;
+  height: 4.5%;
+  border-radius: 0.35cqw;
+  background: #ffffff;
+  border: 1px solid #dcdce4;
+  color: #32324d;
+  font-size: 0.92cqw;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4cqw;
+  box-sizing: border-box;
+}
+
+.addFieldHeaderBtn {
+  position: absolute;
+  left: 83.0%;
+  top: 5.2%;
+  width: 12.9%;
+  height: 4.5%;
+  border-radius: 0.35cqw;
+  background: #f0f0ff;
+  border: 1px solid #d9d8ff;
+  color: #4945ff;
+  font-size: 0.92cqw;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4cqw;
+  box-sizing: border-box;
+}
+
+/* Fields Table Card */
+.fieldsCard {
+  position: absolute;
+  left: 26.48%;
+  top: 14.38%;
+  width: 69.53%;
+  background: #ffffff;
+  border: 1px solid #eaeaef;
+  border-radius: 0.45cqw;
+  box-shadow: 0 1px 4px rgba(33, 33, 52, 0.06);
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+.fieldRow {
+  position: relative;
+  height: 5.25cqw;
+  border-bottom: 1px solid #eaeaef;
+  display: flex;
+  align-items: center;
+  padding: 0 2.4cqw 0 1.6cqw;
+  box-sizing: border-box;
+}
+
+.dragHandle {
+  color: #a5a5ba;
+  font-size: 1cqw;
+  margin-right: 1.2cqw;
+  letter-spacing: 0.05em;
+}
+
+.fieldTypeBadge {
+  width: 2.2cqw;
+  height: 2.2cqw;
+  border-radius: 0.35cqw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95cqw;
+  font-weight: 700;
+  margin-right: 1.2cqw;
+  flex-shrink: 0;
+}
+
+.badgeText {
+  background: #eafbe7;
+  color: #328048;
+  border: 1px solid #c6f0c2;
+}
+
+.badgeUid {
+  background: #f0f0ff;
+  color: #4945ff;
+  border: 1px solid #d9d8ff;
+}
+
+.badgeRelation {
+  background: #f0f0ff;
+  color: #4945ff;
+  border: 1px solid #d9d8ff;
+}
+
+.badgeRichText {
+  background: #eaf5ff;
+  color: #0c75af;
+  border: 1px solid #b8e1ff;
+}
+
+.badgeMedia {
+  background: #f3ecff;
+  color: #7b42bc;
+  border: 1px solid #dfceff;
+}
+
+.fieldName {
+  font-size: 1.05cqw;
+  font-weight: 600;
+  color: #32324d;
+  min-width: 9cqw;
+}
+
+.fieldMeta {
+  font-size: 0.95cqw;
+  color: #666687;
+}
+
+.fieldActions {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 1.4cqw;
+}
+
+.fieldStatusPill {
+  font-size: 0.78cqw;
+  font-weight: 600;
+  padding: 0.2cqw 0.52cqw;
+  border-radius: 0.3cqw;
+}
+
+.rowIcon {
+  width: 1.25cqw;
+  height: 1.25cqw;
+  color: #666687;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.rowIcon svg {
+  width: 1.1cqw;
+  height: 1.1cqw;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.fieldsFooter {
+  background: #f0f0ff;
+  color: #4945ff;
+  font-size: 0.98cqw;
+  font-weight: 600;
+  height: 4.5cqw;
+  display: flex;
+  align-items: center;
+  padding: 0 1.6cqw;
+  gap: 0.7cqw;
+}
+
+/* Empty State Card (Screen 08) */
+.emptyCard {
+  position: absolute;
+  left: 26.48%;
+  top: 14.38%;
+  width: 69.53%;
+  height: 40%;
+  background: #ffffff;
+  border: 1px solid #eaeaef;
+  border-radius: 0.45cqw;
+  box-shadow: 0 1px 4px rgba(33, 33, 52, 0.06);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.3cqw;
+  padding-bottom: 5%;
+  box-sizing: border-box;
+}
+
+.emptyIllustration {
+  width: 4.2cqw;
+  height: 4.2cqw;
+  border-radius: 9999px;
+  background: #f0f0ff;
+  color: #4945ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emptyTitle {
+  font-size: 1.18cqw;
+  font-weight: 500;
+  color: #666687;
+}
+
+.emptyCta {
+  position: absolute;
+  left: 55.4%;
+  top: 42.13%;
+  width: 11.7%;
+  height: 5%;
+  border-radius: 0.35cqw;
+  background: #f0f0ff;
+  border: 1px solid #d9d8ff;
+  color: #4945ff;
+  font-size: 0.92cqw;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4cqw;
+  box-sizing: border-box;
+}
+
+/* Popovers (Screens 02 & 26) */
+.popoverMenu {
+  position: absolute;
+  background: #ffffff;
+  border: 1px solid #dcdce4;
+  border-radius: 0.45cqw;
+  box-shadow: 0 4px 16px rgba(33, 33, 52, 0.14);
+  padding: 0.4cqw;
+  box-sizing: border-box;
+  z-index: 2;
+}
+
+.popoverItem {
+  height: 4.5%;
+  border-radius: 0.3cqw;
+  padding: 0.65cqw 0.85cqw;
+  font-size: 0.95cqw;
+  color: #32324d;
+  display: flex;
+  align-items: center;
+  gap: 0.65cqw;
+  white-space: nowrap;
+}
+
+.popoverItemHighlight {
+  background: #f0f0ff;
+  color: #4945ff;
+  font-weight: 500;
+}
+
+.popoverItemMuted {
+  color: #a5a5ba;
+}
+
+.popoverItemDanger {
+  color: #d02b20;
+}
+
+/* Modals */
+.modalBackdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(50, 50, 77, 0.25);
+  z-index: 3;
+}
+
+.modal {
+  position: absolute;
+  left: 18.5%;
+  width: 63.5%;
+  background: #ffffff;
+  border-radius: 0.5cqw;
+  box-shadow: 0 8px 32px rgba(33, 33, 52, 0.22);
+  border: 1px solid #dcdce4;
+  box-sizing: border-box;
+  z-index: 4;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.modalHeader {
+  height: 4.5cqw;
+  padding: 0 2cqw;
+  border-bottom: 1px solid #eaeaef;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.modalTitleWrap {
+  display: flex;
+  align-items: center;
+  gap: 0.8cqw;
+  font-size: 1.15cqw;
+  font-weight: 700;
+  color: #32324d;
+}
+
+.modalClose {
+  width: 2cqw;
+  height: 2cqw;
+  border: 1px solid #dcdce4;
+  border-radius: 0.35cqw;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #666687;
+  font-size: 1.1cqw;
+}
+
+.modalSubheader {
+  padding: 1.4cqw 2cqw 0;
+  border-bottom: 1px solid #eaeaef;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.modalSubtitleTitle {
+  font-size: 1.25cqw;
+  font-weight: 700;
+  color: #32324d;
+}
+
+.modalSubtitleDesc {
+  font-size: 0.88cqw;
+  color: #666687;
+  margin-top: 0.25cqw;
+  margin-bottom: 1cqw;
+}
+
+.modalTabs {
+  display: flex;
+  gap: 1.8cqw;
+}
+
+.modalTab {
+  font-size: 0.82cqw;
+  font-weight: 700;
+  color: #666687;
+  padding: 0.85cqw 0.4cqw;
+  border-bottom: 2px solid transparent;
+  letter-spacing: 0.03em;
+}
+
+.modalTabActive {
+  color: #4945ff;
+  border-bottom-color: #4945ff;
+}
+
+.modalBody {
+  padding: 1.5cqw 2cqw;
+  flex: 1;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.4cqw 1.6cqw;
+}
+
+.formField {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45cqw;
+}
+
+.formLabel {
+  font-size: 0.9cqw;
+  font-weight: 600;
+  color: #32324d;
+}
+
+.formInput {
+  height: 3.1cqw;
+  border: 1px solid #dcdce4;
+  border-radius: 0.35cqw;
+  background: #ffffff;
+  padding: 0 0.9cqw;
+  font-size: 1.02cqw;
+  color: #32324d;
+  display: flex;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.formInputDisabled {
+  background: #eaeaef;
+  color: #666687;
+}
+
+.formHint {
+  font-size: 0.8cqw;
+  color: #666687;
+  line-height: 1.35;
+}
+
+.modalFooter {
+  background: #f6f6f9;
+  border-top: 1px solid #eaeaef;
+  height: 4.5cqw;
+  padding: 0 2cqw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-shrink: 0;
+}
+
+.footerRight {
+  display: flex;
+  align-items: center;
+  gap: 0.8cqw;
+}
+
+.btnSecondary {
+  height: 2.6cqw;
+  padding: 0 1.1cqw;
+  border-radius: 0.35cqw;
+  background: #ffffff;
+  border: 1px solid #dcdce4;
+  color: #32324d;
+  font-size: 0.92cqw;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4cqw;
+}
+
+.btnOutlineAccent {
+  height: 2.6cqw;
+  padding: 0 1.1cqw;
+  border-radius: 0.35cqw;
+  background: #f0f0ff;
+  border: 1px solid #d9d8ff;
+  color: #4945ff;
+  font-size: 0.92cqw;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4cqw;
+}
+
+.btnPrimary {
+  height: 2.6cqw;
+  padding: 0 1.2cqw;
+  border-radius: 0.35cqw;
+  background: #4945ff;
+  border: 1px solid #4945ff;
+  color: #ffffff;
+  font-size: 0.92cqw;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btnMuted {
+  background: #eaeaef;
+  border-color: #dcdce4;
+  color: #666687;
+}
+
+/* Field Type Picker Cards (Screens 09, 14, 17) */
+.pickerGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.1cqw 1.4cqw;
+}
+
+.pickerCard {
+  height: 5.5cqw;
+  border: 1px solid #eaeaef;
+  border-radius: 0.4cqw;
+  background: #ffffff;
+  padding: 0 1.2cqw;
+  display: flex;
+  align-items: center;
+  gap: 1cqw;
+  box-sizing: border-box;
+}
+
+.pickerTitle {
+  font-size: 1cqw;
+  font-weight: 600;
+  color: #32324d;
+}
+
+.pickerDesc {
+  font-size: 0.82cqw;
+  color: #666687;
+  margin-top: 0.25cqw;
+}
+
+/* Radio Option Cards (Short/Long Text, Single/Multiple Media) */
+.radioCards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2cqw;
+}
+
+.radioCard {
+  border: 1px solid #dcdce4;
+  border-radius: 0.4cqw;
+  padding: 1cqw 1.1cqw;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8cqw;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.radioCardSelected {
+  border-color: #4945ff;
+  background: #f0f0ff;
+}
+
+.radioCircle {
+  width: 1.15cqw;
+  height: 1.15cqw;
+  border-radius: 9999px;
+  border: 1.5px solid #8e8ea9;
+  margin-top: 0.15cqw;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.radioCardSelected .radioCircle {
+  border-color: #4945ff;
+}
+
+.radioDot {
+  width: 0.6cqw;
+  height: 0.6cqw;
+  border-radius: 9999px;
+  background: #4945ff;
+}
+
+.radioTitle {
+  font-size: 0.96cqw;
+  font-weight: 600;
+  color: #32324d;
+}
+
+.radioCardSelected .radioTitle {
+  color: #4945ff;
+}
+
+.radioDesc {
+  font-size: 0.8cqw;
+  color: #666687;
+  margin-top: 0.2cqw;
+}
+
+/* Checkbox Controls */
+.checkboxRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75cqw;
+}
+
+.checkboxBox {
+  width: 1.35cqw;
+  height: 1.35cqw;
+  border-radius: 0.25cqw;
+  border: 1.5px solid #8e8ea9;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 0.1cqw;
+}
+
+.checkboxChecked {
+  background: #4945ff;
+  border-color: #4945ff;
+  color: #ffffff;
+}
+
+.checkboxChecked svg {
+  width: 0.9cqw;
+  height: 0.9cqw;
+  fill: none;
+  stroke: #ffffff;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
